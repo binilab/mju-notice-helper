@@ -68,3 +68,12 @@ def test_html_to_text_handles_line_breaks():
 def test_clean_removes_bom_in_title():
     html = read("list.html").replace("<strong>예시 비교과", "<strong>\ufeff예시 비교과")
     assert parse_list(html)[2].title == "예시 비교과 온라인 강의 수강 안내"
+
+
+def test_image_only_notice_keeps_image_urls():
+    html = read("article.html").replace(
+        '<div class="artclView">',
+        '<div class="artclView"><p><img src="/CrossEditor/binary/images/000001/poster.png"></p></div><div class="unused">',
+    )
+    notice = parse_article(html, ARTICLE_URL, board="장학/학자금공지")
+    assert notice.images == ["https://www.mju.ac.kr/CrossEditor/binary/images/000001/poster.png"]

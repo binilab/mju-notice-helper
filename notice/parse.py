@@ -39,6 +39,8 @@ class Notice:
     url: str
     text: str
     attachments: list[dict] = field(default_factory=list)
+    # 본문이 포스터 이미지뿐인 공지가 있어서 이미지 주소를 따로 남긴다(나중에 OCR).
+    images: list[str] = field(default_factory=list)
     personal_list: bool = False
 
 
@@ -130,5 +132,6 @@ def parse_article(html: str, url: str, board: str, base_url: str = BASE_URL) -> 
         url=url,
         text=html_to_text(body) if body else "",
         attachments=attachments,
+        images=[urljoin(base_url, img["src"]) for img in body.find_all("img", src=True)] if body else [],
         personal_list=personal_list,
     )
