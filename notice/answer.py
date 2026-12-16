@@ -43,7 +43,8 @@ INTENTS = [
 # 첨부파일에만 있는 내용을 묻는 질문
 ASKS_LIST = re.compile(r"목록|명단|리스트|시간표|양식")
 SEMESTER = re.compile(r"(20\d{2})\s*(?:학년도|년)?\s*(\d)\s*학기")
-PERSONAL = re.compile(r"(^|\s)(저|제|내|제가|내가)\s|선발됐|합격했|붙었|입금됐")
+# "학교 내 시설"처럼 '내'가 개인을 뜻하지 않는 경우가 있어서 '제·내'는 질문 맨 앞일 때만 본다.
+PERSONAL = re.compile(r"(^|\s)(저|제가|내가)\s|^(제|내)\s|선발됐|합격했|붙었|입금됐")
 CAMPUSES = ("인문", "자연")
 ATTACHMENT_ONLY = re.compile(r"첨부\s*(파일)?\s*(참조|참고)|붙임\s*참조")
 NOT_YET = re.compile(r"추후\s*(공지|안내)")
@@ -66,6 +67,7 @@ def load_notices(path: Path = NOTICE_FILE) -> list[dict]:
 
 
 def campus_of(notice: dict) -> str | None:
+    # 캠퍼스 공지는 제목 앞에 "[인문캠퍼스-교내근로]"처럼 붙어 있어서 앞부분만 본다.
     for campus in CAMPUSES:
         if campus in notice["title"][:15]:
             return campus
@@ -142,7 +144,6 @@ class NoticeHelper:
                 value += 1.5
             return value
 
-        # 줄 바로 위 두 줄(보통 소제목)에 질문 주제어가 있으면 조금 더 쳐준다.
         # 바로 위 두 줄에 질문 주제어가 있으면 더 쳐준다. 소제목("5. 수강신청 기간")이면 아래 표 행의
         # 제목이나 마찬가지라 그대로 더하고, 일반 문장이면 절반만 더한다.
         def with_context(i: int, pattern: str | None, hint: str | None) -> float:

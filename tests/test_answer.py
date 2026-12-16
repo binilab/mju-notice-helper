@@ -127,3 +127,8 @@ def test_last_date_fills_missing_year():
     assert last_date(["2026. 11. 30.( 월 ) ~ 12. 4.( 금 )"], 2026) == date(2026, 12, 4)
     assert last_date(["2026. 12. 21.(월) ~ 2027. 1. 12.(화)"], 2026) == date(2027, 1, 12)
     assert last_date(["날짜 없음"], 2026) is None
+
+
+def test_word_nae_in_middle_is_not_personal():
+    # "학교 내"의 '내'는 개인을 묻는 말이 아니라서 보류하면 안 된다.
+    assert helper().answer("캠퍼스 내 교내근로 지원서는 어디로 내요?").action == "되묻기"
