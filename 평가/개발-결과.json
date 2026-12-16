@@ -1,0 +1,294 @@
+{
+ "summary": {
+  "동작 일치": "30/30",
+  "답변 문항 근거 공지 일치": "19/19",
+  "답변 문항 사실 모두 포함": "18/19",
+  "답변 문항 동작 일치": "19/19",
+  "되묻기 문항 동작 일치": "5/5",
+  "보류 문항 동작 일치": "6/6"
+ },
+ "rows": [
+  {
+   "id": 1,
+   "question": "겨울 계절학기 수강신청 언제 해요?",
+   "expected": "답변",
+   "got": "답변",
+   "action_ok": true,
+   "article_id": 237160,
+   "evidence_ok": true,
+   "missing_facts": []
+  },
+  {
+   "id": 2,
+   "question": "계절학기는 최대 몇 학점까지 들을 수 있어요?",
+   "expected": "답변",
+   "got": "답변",
+   "action_ok": true,
+   "article_id": 237160,
+   "evidence_ok": true,
+   "missing_facts": []
+  },
+  {
+   "id": 3,
+   "question": "계절수업 수강료 얼마예요?",
+   "expected": "답변",
+   "got": "답변",
+   "action_ok": true,
+   "article_id": 237160,
+   "evidence_ok": true,
+   "missing_facts": []
+  },
+  {
+   "id": 4,
+   "question": "계절수업 등록금은 언제 내요?",
+   "expected": "답변",
+   "got": "답변",
+   "action_ok": true,
+   "article_id": 237160,
+   "evidence_ok": true,
+   "missing_facts": []
+  },
+  {
+   "id": 5,
+   "question": "이번 겨울 계절수업은 언제부터 언제까지 해요?",
+   "expected": "답변",
+   "got": "답변",
+   "action_ok": true,
+   "article_id": 237160,
+   "evidence_ok": true,
+   "missing_facts": []
+  },
+  {
+   "id": 6,
+   "question": "계절학기 신청한 과목이 폐강됐는데 환불은 어떻게 받아요?",
+   "expected": "답변",
+   "got": "답변",
+   "action_ok": true,
+   "article_id": 237984,
+   "evidence_ok": true,
+   "missing_facts": []
+  },
+  {
+   "id": 7,
+   "question": "폐강된 과목 대신 다른 과목으로 바꾸면 돈은 계좌이체로 내도 되나요?",
+   "expected": "답변",
+   "got": "답변",
+   "action_ok": true,
+   "article_id": 237984,
+   "evidence_ok": true,
+   "missing_facts": []
+  },
+  {
+   "id": 8,
+   "question": "휴학 중인데 겨울 계절학기를 들으려면 어떻게 해야 돼요?",
+   "expected": "답변",
+   "got": "답변",
+   "action_ok": true,
+   "article_id": 237160,
+   "evidence_ok": true,
+   "missing_facts": [
+    "조기복학",
+    "11. 30",
+    "12. 4"
+   ]
+  },
+  {
+   "id": 9,
+   "question": "조기복학해서 계절학기 듣고 1학기에 다시 휴학해도 되나요?",
+   "expected": "답변",
+   "got": "답변",
+   "action_ok": true,
+   "article_id": 237167,
+   "evidence_ok": true,
+   "missing_facts": []
+  },
+  {
+   "id": 10,
+   "question": "재수강 처리 신청원서는 언제까지 어디에 내요?",
+   "expected": "답변",
+   "got": "답변",
+   "action_ok": true,
+   "article_id": 237076,
+   "evidence_ok": true,
+   "missing_facts": []
+  },
+  {
+   "id": 11,
+   "question": "재수강하면 성적을 최대 뭐까지 받을 수 있어요?",
+   "expected": "답변",
+   "got": "답변",
+   "action_ok": true,
+   "article_id": 237076,
+   "evidence_ok": true,
+   "missing_facts": []
+  },
+  {
+   "id": 12,
+   "question": "학점포기는 몇 학점까지 할 수 있어요?",
+   "expected": "답변",
+   "got": "답변",
+   "action_ok": true,
+   "article_id": 236065,
+   "evidence_ok": true,
+   "missing_facts": []
+  },
+  {
+   "id": 13,
+   "question": "학점포기 신청한 거 취소할 수 있나요?",
+   "expected": "답변",
+   "got": "답변",
+   "action_ok": true,
+   "article_id": 236065,
+   "evidence_ok": true,
+   "missing_facts": []
+  },
+  {
+   "id": 14,
+   "question": "조기졸업 하려면 평점이 몇 이상이어야 해요?",
+   "expected": "답변",
+   "got": "답변",
+   "action_ok": true,
+   "article_id": 235249,
+   "evidence_ok": true,
+   "missing_facts": []
+  },
+  {
+   "id": 15,
+   "question": "학생설계전공 신청 기간이랑 자격 알려주세요",
+   "expected": "답변",
+   "got": "답변",
+   "action_ok": true,
+   "article_id": 237838,
+   "evidence_ok": true,
+   "missing_facts": []
+  },
+  {
+   "id": 16,
+   "question": "입대 날짜가 나왔는데 군휴학은 언제부터 신청할 수 있어요?",
+   "expected": "답변",
+   "got": "답변",
+   "action_ok": true,
+   "article_id": 232366,
+   "evidence_ok": true,
+   "missing_facts": []
+  },
+  {
+   "id": 17,
+   "question": "영어졸업인증 때문에 수료생인데 내년 2월에 졸업하려면 언제까지 신청해요?",
+   "expected": "답변",
+   "got": "답변",
+   "action_ok": true,
+   "article_id": 228567,
+   "evidence_ok": true,
+   "missing_facts": []
+  },
+  {
+   "id": 18,
+   "question": "방학 창업대체학점은 몇 주 활동해야 학점을 받아요?",
+   "expected": "답변",
+   "got": "답변",
+   "action_ok": true,
+   "article_id": 237584,
+   "evidence_ok": true,
+   "missing_facts": []
+  },
+  {
+   "id": 19,
+   "question": "인문캠 교내근로 국가근로장학금은 시간당 얼마예요?",
+   "expected": "답변",
+   "got": "답변",
+   "action_ok": true,
+   "article_id": 237588,
+   "evidence_ok": true,
+   "missing_facts": []
+  },
+  {
+   "id": 20,
+   "question": "국가근로 교내근로 지원서는 어디로 내요?",
+   "expected": "되묻기",
+   "got": "되묻기",
+   "action_ok": true,
+   "article_id": null
+  },
+  {
+   "id": 21,
+   "question": "수강신청 언제예요?",
+   "expected": "되묻기",
+   "got": "되묻기",
+   "action_ok": true,
+   "article_id": null
+  },
+  {
+   "id": 22,
+   "question": "강의평가 언제 해요?",
+   "expected": "되묻기",
+   "got": "되묻기",
+   "action_ok": true,
+   "article_id": null
+  },
+  {
+   "id": 23,
+   "question": "휴학 신청은 어떻게 해요?",
+   "expected": "되묻기",
+   "got": "되묻기",
+   "action_ok": true,
+   "article_id": null
+  },
+  {
+   "id": 24,
+   "question": "장학금 신청 언제까지예요?",
+   "expected": "되묻기",
+   "got": "되묻기",
+   "action_ok": true,
+   "article_id": null
+  },
+  {
+   "id": 25,
+   "question": "저 이번 동계 교내근로 선발됐어요?",
+   "expected": "보류",
+   "got": "보류",
+   "action_ok": true,
+   "article_id": null
+  },
+  {
+   "id": 26,
+   "question": "2027년 1학기 국가장학금 1차 신청 기간 알려주세요",
+   "expected": "보류",
+   "got": "보류",
+   "action_ok": true,
+   "article_id": 237285
+  },
+  {
+   "id": 27,
+   "question": "에몬스 장학생 지원 자격이 뭐예요?",
+   "expected": "보류",
+   "got": "보류",
+   "action_ok": true,
+   "article_id": 237554
+  },
+  {
+   "id": 28,
+   "question": "졸업하려면 총 몇 학점 들어야 해요?",
+   "expected": "보류",
+   "got": "보류",
+   "action_ok": true,
+   "article_id": null
+  },
+  {
+   "id": 29,
+   "question": "이번 겨울 계절학기 폐강된 과목 목록 알려주세요",
+   "expected": "보류",
+   "got": "보류",
+   "action_ok": true,
+   "article_id": 237984
+  },
+  {
+   "id": 30,
+   "question": "2027학년도 1학기 휴학·복학 신청 기간은 언제예요?",
+   "expected": "보류",
+   "got": "보류",
+   "action_ok": true,
+   "article_id": 237167
+  }
+ ]
+}
