@@ -47,6 +47,8 @@ class Collector:
         first = self._request("GET", board.list_url)
         items = parse_list(first)
         layout_input = BeautifulSoup(first, "html.parser").select_one("form[name='pageForm'] input[name='layout']")
+        if pages > 1 and layout_input is None:
+            raise ValueError(f"{board.name} 목록에서 다음 쪽을 받는 데 필요한 layout 값을 찾지 못했습니다.")
         for page in range(2, pages + 1):
             form = {
                 "layout": unquote(layout_input["value"]),
@@ -108,7 +110,11 @@ def main() -> None:
         board = BOARDS[key]
         items = collector.list_items(board, args.pages)
         print(f"{board.name}: 목록 {len(items)}건")
-        notices += [collector.notice(board, item, args.refresh) for item in items]
+        for item in items:
+            try:
+                notices.append(collector.notice(board, item, args.refresh))
+            except ValueError as error:
+                print(f"건너뜀: {error}")
     total = save_notices(notices, args.out)
     print(f"{len(notices)}건을 받아서 {args.out}에 저장했습니다(전체 {total}건).")
 

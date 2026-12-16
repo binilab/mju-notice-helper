@@ -2,6 +2,8 @@
 
 from pathlib import Path
 
+import pytest
+
 from bs4 import BeautifulSoup
 
 from notice.parse import html_to_text, parse_article, parse_list
@@ -77,3 +79,8 @@ def test_image_only_notice_keeps_image_urls():
     )
     notice = parse_article(html, ARTICLE_URL, board="장학/학자금공지")
     assert notice.images == ["https://www.mju.ac.kr/CrossEditor/binary/images/000001/poster.png"]
+
+
+def test_parse_article_raises_on_missing_title():
+    with pytest.raises(ValueError):
+        parse_article("<html><body>삭제된 글입니다</body></html>", ARTICLE_URL, board="학사공지")

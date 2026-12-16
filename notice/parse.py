@@ -109,7 +109,11 @@ def html_to_text(element: Tag) -> str:
 
 def parse_article(html: str, url: str, board: str, base_url: str = BASE_URL) -> Notice:
     soup = BeautifulSoup(html, "html.parser")
-    title = clean(soup.select_one(".artclViewTitle").get_text())
+    title_tag = soup.select_one(".artclViewTitle")
+    if title_tag is None:
+        # 삭제된 글이나 오류 페이지면 제목 영역이 없다.
+        raise ValueError(f"공지 본문을 찾지 못했습니다: {url}")
+    title = clean(title_tag.get_text())
     meta = {}
     for item in soup.select(".head_info li"):
         label = item.find("strong")
