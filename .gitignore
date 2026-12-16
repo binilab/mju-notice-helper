@@ -1,0 +1,7 @@
+# 학교 공지 원문은 저작권이 학교에 있어서 올리지 않는다. 수집기로 각자 받아서 쓴다.
+data/
+
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store

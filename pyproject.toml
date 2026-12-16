@@ -1,0 +1,19 @@
+[project]
+name = "mju-notice-helper"
+version = "0.1.0"
+description = "명지대 공지를 근거로 답하고, 근거가 없으면 답하지 않는 학생용 공지 도우미"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "beautifulsoup4>=4.12",
+    "requests>=2.31",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
