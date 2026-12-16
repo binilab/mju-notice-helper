@@ -63,3 +63,8 @@ def test_html_to_text_handles_line_breaks():
     element = BeautifulSoup("<div>첫 줄<br>둘째 줄<p>  셋째   줄 </p></div>", "html.parser").div
     assert html_to_text(element) == "첫 줄\n둘째 줄\n셋째 줄"
 
+
+
+def test_clean_removes_bom_in_title():
+    html = read("list.html").replace("<strong>예시 비교과", "<strong>\ufeff예시 비교과")
+    assert parse_list(html)[2].title == "예시 비교과 온라인 강의 수강 안내"

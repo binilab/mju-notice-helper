@@ -43,6 +43,8 @@ class Notice:
 
 
 def clean(text: str) -> str:
+    # 일부 제목 앞에 BOM(\ufeff)이나 폭 없는 공백이 붙어 있어서 같이 지운다.
+    text = text.replace("\ufeff", "").replace("\u200b", "")
     return re.sub(r"\s+", " ", text).strip()
 
 
