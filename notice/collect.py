@@ -8,14 +8,14 @@
 """
 
 import argparse
-from dataclasses import asdict
 import json
-from pathlib import Path
 import time
+from dataclasses import asdict
+from pathlib import Path
 from urllib.parse import unquote
 
-from bs4 import BeautifulSoup
 import requests
+from bs4 import BeautifulSoup
 
 from .boards import BOARDS, Board
 from .parse import ListItem, Notice, parse_article, parse_list
@@ -49,9 +49,16 @@ class Collector:
         layout_input = BeautifulSoup(first, "html.parser").select_one("form[name='pageForm'] input[name='layout']")
         for page in range(2, pages + 1):
             form = {
-                "layout": unquote(layout_input["value"]), "page": page, "srchColumn": "", "srchWrd": "",
-                "bbsClSeq": "", "bbsOpenWrdSeq": "", "rgsBgndeStr": "", "rgsEnddeStr": "",
-                "isViewMine": "false", "isView": "true",
+                "layout": unquote(layout_input["value"]),
+                "page": page,
+                "srchColumn": "",
+                "srchWrd": "",
+                "bbsClSeq": "",
+                "bbsOpenWrdSeq": "",
+                "rgsBgndeStr": "",
+                "rgsEnddeStr": "",
+                "isViewMine": "false",
+                "isView": "true",
             }
             items += parse_list(self._request("POST", board.page_url, data=form))
 

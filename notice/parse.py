@@ -1,8 +1,8 @@
 """게시판 목록 HTML과 공지 본문 HTML에서 필요한 값만 뽑는다."""
 
+import re
 from copy import copy
 from dataclasses import dataclass, field
-import re
 from urllib.parse import urljoin
 
 from bs4 import BeautifulSoup, Tag

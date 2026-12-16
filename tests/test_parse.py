@@ -2,8 +2,9 @@
 
 from pathlib import Path
 
-from notice.parse import html_to_text, parse_article, parse_list
 from bs4 import BeautifulSoup
+
+from notice.parse import html_to_text, parse_article, parse_list
 
 FIXTURES = Path(__file__).parent / "fixtures"
 ARTICLE_URL = "https://www.mju.ac.kr/bbs/mjukr/145/900003/artclView.do"
@@ -62,7 +63,6 @@ def test_personal_list_notice_drops_attachments():
 def test_html_to_text_handles_line_breaks():
     element = BeautifulSoup("<div>첫 줄<br>둘째 줄<p>  셋째   줄 </p></div>", "html.parser").div
     assert html_to_text(element) == "첫 줄\n둘째 줄\n셋째 줄"
-
 
 
 def test_clean_removes_bom_in_title():
